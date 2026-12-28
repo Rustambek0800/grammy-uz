@@ -1,0 +1,22 @@
+{
+  "name": "grammy-uz",
+  "version": "0.1.0",
+  "description": "Uzbek helpers for grammY bots: +998 phone numbers, so'm amounts and dates",
+  "license": "MIT",
+  "author": "Rustambek0800",
+  "repository": { "type": "git", "url": "git+https://github.com/Rustambek0800/grammy-uz.git" },
+  "keywords": ["grammy", "telegram", "bot", "uzbek", "uzbekistan", "phone", "som"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": { "grammy": "^1.30.0" },
+  "devDependencies": { "grammy": "^1.30.0", "typescript": "^5.6.0" }
+}
