@@ -9,7 +9,7 @@ Uzbek helpers for [grammY](https://grammy.dev) bots: `+998` phone numbers, so'm 
 ## Install
 
 ```sh
-npm install github:Rustambek0800/grammy-uz
+npm install grammy-uz
 ```
 
 Try it in Telegram: [@grammy_uz_demo_bot](https://t.me/grammy_uz_demo_bot)
